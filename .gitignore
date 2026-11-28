@@ -1,0 +1,18 @@
+# Python virtual environment
+emotion-env/
+.venv/
+venv/
+
+# Generated feature files
+features/
+
+# Raw audio and video data
+Friends_Clips/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local runtime/state files
+last_processed.txt
